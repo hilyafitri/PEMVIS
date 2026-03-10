@@ -1,7 +1,4 @@
 # Week2-Tugas1.py
-# Nama  : Hilya Fitri
-# NIM   : Isi NIM
-# Kelas : Isi Kelas
 
 import sys
 from PySide6.QtWidgets import QApplication, QWidget, QLabel, QLineEdit, QPushButton, QVBoxLayout, QMessageBox
